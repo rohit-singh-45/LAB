@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Unit Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Unit Converter</h1>
+
+    <div class="converter">
+      <h2>Temperature</h2>
+      <input type="number" id="celsius" placeholder="Celsius" />
+      <button onclick="convertTemp('CtoF')">→ Fahrenheit</button>
+      <input type="number" id="fahrenheit" placeholder="Fahrenheit" />
+      <button onclick="convertTemp('FtoC')" id="btn1">→ Celsius</button>
+    </div>
+
+    <div class="converter">
+      <h2>Weight</h2>
+      <input type="number" id="kg" placeholder="Kilograms" />
+      <button onclick="convertWeight('KgToLb')" id="btn2">→ Pounds</button>
+      <input type="number" id="lb" placeholder="Pounds" />
+      <button onclick="convertWeight('LbToKg')">→ Kilograms</button>
+    </div>
+
+    <div class="converter">
+      <h2>Distance</h2>
+      <input type="number" id="miles" placeholder="Miles" />
+      <button onclick="convertDistance('MilesToKm')">→ Kilometers</button>
+      <input type="number" id="km" placeholder="Kilometers" />
+      <button onclick="convertDistance('KmToMiles')" id="btn3">→ Miles</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html> 
